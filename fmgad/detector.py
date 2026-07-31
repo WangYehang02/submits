@@ -322,7 +322,7 @@ class ResFlowGAD(BaseTransform):
             dm_rec = torch.tensor([float(pyg_rec)])
             dm_auprc = torch.tensor([float(pyg_auprc)])
             dm_f1 = torch.tensor([float(pyg_f1)])
-            # Optional: keep final scores for label-free selection (CSM/CST).
+            # Optional: keep final scores for label-free selection (CSM).
             self._last_scores = mean_scores.detach().cpu()
             del self._ensemble_scores
         else:
